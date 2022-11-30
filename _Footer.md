@@ -1,0 +1,1 @@
+Developed by [Daniel De la Cruz](https://danieldelagavarain-dev.vercel.app/).
