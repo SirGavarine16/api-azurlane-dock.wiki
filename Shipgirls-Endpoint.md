@@ -1,1 +1,1 @@
-# Shipgirls Endpoint
+# api/shipgirls
